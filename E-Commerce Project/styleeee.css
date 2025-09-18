@@ -1,0 +1,22 @@
+form{
+    border: 1px solid black;
+    width: 300px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 25px;
+    }
+
+    
+    .group{
+        display: flex;
+        margin-bottom: 5px;
+    }
+
+    label{
+        width: 150px;
+    }
+
+    .btn{
+        display: flex;
+        gap: 180px;
+    }
